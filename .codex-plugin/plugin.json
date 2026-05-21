@@ -1,0 +1,36 @@
+{
+  "name": "archi-doc-fill-assistant",
+  "version": "0.1.0",
+  "description": "本地运行的建筑项目资料自动填写助手插件。",
+  "author": {
+    "name": "Local",
+    "email": "local@example.com",
+    "url": "https://example.local"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "document",
+    "docx",
+    "xlsx",
+    "local",
+    "plugin"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "建筑资料填写助手",
+    "shortDescription": "本地补全文档和表格资料。",
+    "longDescription": "在本机启动 FastAPI 服务，上传完整资料与待填写 Word/Excel 文件，通过 OpenAI 兼容接口或规则兜底生成补全文件。",
+    "developerName": "Local",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "启动建筑资料填写助手",
+      "帮我本地补全 Word/Excel 资料",
+      "检查插件运行配置"
+    ],
+    "brandColor": "#2563EB"
+  }
+}

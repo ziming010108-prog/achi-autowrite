@@ -1,0 +1,1066 @@
+{
+  "jobId": "formal_case_04_word_to_excel-ai-only-regenerated",
+  "downloadName": "已填写结果.xlsx",
+  "downloadUrl": "",
+  "mode": "ai",
+  "warning": "",
+  "sourceFields": [
+    {
+      "name": "工程名称",
+      "value": "苏州澄湖科创园三期工程",
+      "evidence": "表2 第2行：工程名称 | 苏州澄湖科创园三期工程 | 项目概况"
+    },
+    {
+      "name": "项目代码",
+      "value": "SZCHKCY-2026-03",
+      "evidence": "表2 第3行：项目代码 | SZCHKCY-2026-03 | 项目概况"
+    },
+    {
+      "name": "工程地址",
+      "value": "苏州市吴中区澄湖路 88 号",
+      "evidence": "表2 第4行：工程地址 | 苏州市吴中区澄湖路 88 号 | 项目概况"
+    },
+    {
+      "name": "建设规模",
+      "value": "4栋研发办公楼、1栋配套服务中心、地下车库及室外景观工程",
+      "evidence": "表2 第5行：建设规模 | 4栋研发办公楼、1栋配套服务中心、地下车库及室外景观工程 | 项目概况"
+    },
+    {
+      "name": "建筑面积",
+      "value": "142,350.75 平方米",
+      "evidence": "表2 第6行：建筑面积 | 142,350.75 平方米 | 项目概况"
+    },
+    {
+      "name": "结构形式",
+      "value": "框架-剪力墙结构",
+      "evidence": "表2 第7行：结构形式 | 框架-剪力墙结构 | 项目概况"
+    },
+    {
+      "name": "合同编号",
+      "value": "SZCHKCY-SG-2026-021",
+      "evidence": "表2 第8行：合同编号 | SZCHKCY-SG-2026-021 | 合同许可"
+    },
+    {
+      "name": "施工许可证编号",
+      "value": "320506202611080101",
+      "evidence": "表2 第9行：施工许可证编号 | 320506202611080101 | 合同许可"
+    },
+    {
+      "name": "合同价款",
+      "value": "512,900,000 元",
+      "evidence": "表2 第10行：合同价款 | 512,900,000 元 | 合同许可"
+    },
+    {
+      "name": "计划开工日期",
+      "value": "2026年11月08日",
+      "evidence": "表2 第11行：计划开工日期 | 2026年11月08日 | 合同许可"
+    },
+    {
+      "name": "计划竣工日期",
+      "value": "2029年02月28日",
+      "evidence": "表2 第12行：计划竣工日期 | 2029年02月28日 | 合同许可"
+    },
+    {
+      "name": "质量目标",
+      "value": "确保姑苏杯，争创扬子杯",
+      "evidence": "表2 第13行：质量目标 | 确保姑苏杯，争创扬子杯 | 管理目标"
+    },
+    {
+      "name": "安全文明目标",
+      "value": "江苏省建筑施工标准化星级工地",
+      "evidence": "表2 第14行：安全文明目标 | 江苏省建筑施工标准化星级工地 | 管理目标"
+    },
+    {
+      "name": "建设单位",
+      "value": "苏州澄湖科技发展有限公司",
+      "evidence": "表2 第15行：建设单位 | 苏州澄湖科技发展有限公司 | 参建单位"
+    },
+    {
+      "name": "建设单位负责人",
+      "value": "沈清源",
+      "evidence": "表2 第16行：建设单位负责人 | 沈清源 | 参建单位"
+    },
+    {
+      "name": "施工单位",
+      "value": "中建三局集团有限公司",
+      "evidence": "表2 第17行：施工单位 | 中建三局集团有限公司 | 参建单位"
+    },
+    {
+      "name": "项目经理",
+      "value": "唐宇航",
+      "evidence": "表2 第18行：项目经理 | 唐宇航 | 人员信息"
+    },
+    {
+      "name": "项目经理证书编号",
+      "value": "鄂1422023202403355",
+      "evidence": "表2 第19行：项目经理证书编号 | 鄂1422023202403355 | 人员信息"
+    },
+    {
+      "name": "监理单位",
+      "value": "苏州建设监理有限公司",
+      "evidence": "表2 第20行：监理单位 | 苏州建设监理有限公司 | 参建单位"
+    },
+    {
+      "name": "总监理工程师",
+      "value": "韩志明",
+      "evidence": "表2 第21行：总监理工程师 | 韩志明 | 人员信息"
+    },
+    {
+      "name": "总监注册号",
+      "value": "32015678",
+      "evidence": "表2 第22行：总监注册号 | 32015678 | 人员信息"
+    },
+    {
+      "name": "设计单位",
+      "value": "苏州规划设计研究院股份有限公司",
+      "evidence": "表2 第23行：设计单位 | 苏州规划设计研究院股份有限公司 | 参建单位"
+    },
+    {
+      "name": "设计单位负责人",
+      "value": "刘若川",
+      "evidence": "表2 第24行：设计单位负责人 | 刘若川 | 参建单位"
+    },
+    {
+      "name": "勘察单位",
+      "value": "江苏苏州地质工程勘察院",
+      "evidence": "表2 第25行：勘察单位 | 江苏苏州地质工程勘察院 | 参建单位"
+    },
+    {
+      "name": "勘察单位负责人",
+      "value": "顾晨阳",
+      "evidence": "表2 第26行：勘察单位负责人 | 顾晨阳 | 参建单位"
+    }
+  ],
+  "slots": [
+    {
+      "id": "xlsx:cell:报审汇总表:F1",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F1；当前值：空白；左侧：复核状态",
+      "label_hint": "复核状态",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F1"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C2",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C2；当前值：空白；左侧：工程名称；上方：填写内容",
+      "label_hint": "工程名称",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C2"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F2",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F2；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F2"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C3",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C3；当前值：空白；左侧：项目代码；上方：填写内容",
+      "label_hint": "项目代码",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C3"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F3",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F3；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F3"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C4",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C4；当前值：空白；左侧：工程地址；上方：填写内容",
+      "label_hint": "工程地址",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C4"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F4",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F4；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F4"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C5",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C5；当前值：空白；左侧：建设规模；上方：填写内容",
+      "label_hint": "建设规模",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C5"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F5",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F5；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F5"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C6",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C6；当前值：空白；左侧：建筑面积；上方：填写内容",
+      "label_hint": "建筑面积",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C6"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F6",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F6；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F6"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C7",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C7；当前值：空白；左侧：结构形式；上方：填写内容",
+      "label_hint": "结构形式",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C7"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F7",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F7；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F7"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C8",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C8；当前值：空白；左侧：合同编号；上方：填写内容",
+      "label_hint": "合同编号",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C8"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F8",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F8；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F8"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C9",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C9；当前值：空白；左侧：施工许可证编号；上方：填写内容",
+      "label_hint": "施工许可证编号",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C9"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F9",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F9；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F9"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C10",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C10；当前值：空白；左侧：合同价款；上方：填写内容",
+      "label_hint": "合同价款",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C10"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F10",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F10；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F10"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C11",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C11；当前值：空白；左侧：计划开工日期；上方：填写内容",
+      "label_hint": "计划开工日期",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C11"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F11",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F11；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F11"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C12",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C12；当前值：空白；左侧：计划竣工日期；上方：填写内容",
+      "label_hint": "计划竣工日期",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C12"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F12",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F12；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F12"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C13",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C13；当前值：空白；左侧：质量目标；上方：填写内容",
+      "label_hint": "质量目标",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C13"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F13",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F13；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F13"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:C14",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：C14；当前值：空白；左侧：安全文明目标；上方：填写内容",
+      "label_hint": "安全文明目标",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "C14"
+      }
+    },
+    {
+      "id": "xlsx:cell:报审汇总表:F14",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：报审汇总表；单元格：F14；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "报审汇总表",
+        "cell": "F14"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:F1",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：F1；当前值：空白；左侧：复核状态",
+      "label_hint": "复核状态",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "F1"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:B2",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：B2；当前值：空白；左侧：建设单位；上方：单位名称",
+      "label_hint": "建设单位",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "B2"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:C2",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：C2；当前值：空白；左侧：建设单位；上方：负责人",
+      "label_hint": "建设单位负责人",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "C2"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:F2",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：F2；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "F2"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:B3",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：B3；当前值：空白；左侧：施工单位；上方：单位名称",
+      "label_hint": "施工单位",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "B3"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:C3",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：C3；当前值：空白；左侧：施工单位；上方：负责人",
+      "label_hint": "施工单位负责人",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "C3"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:D3",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：D3；当前值：空白；左侧：施工单位；上方：不适用",
+      "label_hint": "施工单位",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "D3"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:F3",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：F3；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "F3"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:B4",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：B4；当前值：空白；左侧：监理单位；上方：单位名称",
+      "label_hint": "监理单位",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "B4"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:C4",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：C4；当前值：空白；左侧：监理单位；上方：负责人",
+      "label_hint": "监理单位负责人",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "C4"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:D4",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：D4；当前值：空白；左侧：监理单位；上方：不适用",
+      "label_hint": "监理单位",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "D4"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:F4",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：F4；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "F4"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:B5",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：B5；当前值：空白；左侧：设计单位；上方：单位名称",
+      "label_hint": "设计单位",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "B5"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:C5",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：C5；当前值：空白；左侧：设计单位；上方：负责人",
+      "label_hint": "设计单位负责人",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "C5"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:F5",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：F5；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "F5"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:B6",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：B6；当前值：空白；左侧：勘察单位；上方：单位名称",
+      "label_hint": "勘察单位",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "B6"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:C6",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：C6；当前值：空白；左侧：勘察单位；上方：负责人",
+      "label_hint": "勘察单位负责人",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "C6"
+      }
+    },
+    {
+      "id": "xlsx:cell:责任主体复核表:F6",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：责任主体复核表；单元格：F6；当前值：空白；左侧：待复核",
+      "label_hint": "待复核",
+      "location": {
+        "sheet": "责任主体复核表",
+        "cell": "F6"
+      }
+    },
+    {
+      "id": "xlsx:cell:人工审核区:D1",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：人工审核区；单元格：D1；当前值：空白；左侧：填写说明",
+      "label_hint": "填写说明",
+      "location": {
+        "sheet": "人工审核区",
+        "cell": "D1"
+      }
+    },
+    {
+      "id": "xlsx:cell:人工审核区:B2",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：人工审核区；单元格：B2；当前值：空白；左侧：复核意见；上方：审核内容",
+      "label_hint": "复核意见",
+      "location": {
+        "sheet": "人工审核区",
+        "cell": "B2"
+      }
+    },
+    {
+      "id": "xlsx:cell:人工审核区:D2",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：人工审核区；单元格：D2；当前值：空白；左侧：人工填写，不自动填充",
+      "label_hint": "人工填写，不自动填充",
+      "location": {
+        "sheet": "人工审核区",
+        "cell": "D2"
+      }
+    },
+    {
+      "id": "xlsx:cell:人工审核区:B3",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：人工审核区；单元格：B3；当前值：空白；左侧：审核结论；上方：审核内容",
+      "label_hint": "审核结论",
+      "location": {
+        "sheet": "人工审核区",
+        "cell": "B3"
+      }
+    },
+    {
+      "id": "xlsx:cell:人工审核区:D3",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：人工审核区；单元格：D3；当前值：空白；左侧：人工填写，不自动填充",
+      "label_hint": "人工填写，不自动填充",
+      "location": {
+        "sheet": "人工审核区",
+        "cell": "D3"
+      }
+    },
+    {
+      "id": "xlsx:cell:人工审核区:B4",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：人工审核区；单元格：B4；当前值：空白；左侧：审核日期；上方：审核内容",
+      "label_hint": "审核日期",
+      "location": {
+        "sheet": "人工审核区",
+        "cell": "B4"
+      }
+    },
+    {
+      "id": "xlsx:cell:人工审核区:D4",
+      "file_type": "xlsx",
+      "kind": "empty_cell",
+      "context": "工作表：人工审核区；单元格：D4；当前值：空白；左侧：人工填写，不自动填充",
+      "label_hint": "人工填写，不自动填充",
+      "location": {
+        "sheet": "人工审核区",
+        "cell": "D4"
+      }
+    }
+  ],
+  "fills": [
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C2",
+      "value": "苏州澄湖科创园三期工程",
+      "source_field": "工程名称",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C3",
+      "value": "SZCHKCY-2026-03",
+      "source_field": "项目代码",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C4",
+      "value": "苏州市吴中区澄湖路 88 号",
+      "source_field": "工程地址",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C5",
+      "value": "4栋研发办公楼、1栋配套服务中心、地下车库及室外景观工程",
+      "source_field": "建设规模",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C6",
+      "value": "142,350.75 平方米",
+      "source_field": "建筑面积",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C7",
+      "value": "框架-剪力墙结构",
+      "source_field": "结构形式",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C8",
+      "value": "SZCHKCY-SG-2026-021",
+      "source_field": "合同编号",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C9",
+      "value": "320506202611080101",
+      "source_field": "施工许可证编号",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C10",
+      "value": "512,900,000 元",
+      "source_field": "合同价款",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C11",
+      "value": "2026年11月08日",
+      "source_field": "计划开工日期",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C12",
+      "value": "2029年02月28日",
+      "source_field": "计划竣工日期",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C13",
+      "value": "确保姑苏杯，争创扬子杯",
+      "source_field": "质量目标",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:报审汇总表:C14",
+      "value": "江苏省建筑施工标准化星级工地",
+      "source_field": "安全文明目标",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:B2",
+      "value": "苏州澄湖科技发展有限公司",
+      "source_field": "建设单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:C2",
+      "value": "沈清源",
+      "source_field": "建设单位负责人",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:B3",
+      "value": "中建三局集团有限公司",
+      "source_field": "施工单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:C3",
+      "value": "唐宇航",
+      "source_field": "项目经理",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:D3",
+      "value": "中建三局集团有限公司",
+      "source_field": "施工单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:B4",
+      "value": "苏州建设监理有限公司",
+      "source_field": "监理单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:C4",
+      "value": "韩志明",
+      "source_field": "总监理工程师",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:D4",
+      "value": "苏州建设监理有限公司",
+      "source_field": "监理单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:B5",
+      "value": "苏州规划设计研究院股份有限公司",
+      "source_field": "设计单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:C5",
+      "value": "刘若川",
+      "source_field": "设计单位负责人",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:B6",
+      "value": "江苏苏州地质工程勘察院",
+      "source_field": "勘察单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "xlsx:cell:责任主体复核表:C6",
+      "value": "顾晨阳",
+      "source_field": "勘察单位负责人",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    }
+  ],
+  "filledText": "报审汇总表: A1=序号 | B1=待填写项目 | C1=填写内容 | D1=资料用途 | E1=复核状态\n报审汇总表: A2=1 | B2=工程名称 | C2=苏州澄湖科创园三期工程 | D2=开工报审 | E2=待复核\n报审汇总表: A3=2 | B3=项目代码 | C3=SZCHKCY-2026-03 | D3=开工报审 | E3=待复核\n报审汇总表: A4=3 | B4=工程地址 | C4=苏州市吴中区澄湖路 88 号 | D4=开工报审 | E4=待复核\n报审汇总表: A5=4 | B5=建设规模 | C5=4栋研发办公楼、1栋配套服务中心、地下车库及室外景观工程 | D5=工程概况 | E5=待复核\n报审汇总表: A6=5 | B6=建筑面积 | C6=142,350.75 平方米 | D6=工程概况 | E6=待复核\n报审汇总表: A7=6 | B7=结构形式 | C7=框架-剪力墙结构 | D7=工程概况 | E7=待复核\n报审汇总表: A8=7 | B8=合同编号 | C8=SZCHKCY-SG-2026-021 | D8=合同许可 | E8=待复核\n报审汇总表: A9=8 | B9=施工许可证编号 | C9=320506202611080101 | D9=合同许可 | E9=待复核\n报审汇总表: A10=9 | B10=合同价款 | C10=512,900,000 元 | D10=合同许可 | E10=待复核\n报审汇总表: A11=10 | B11=计划开工日期 | C11=2026年11月08日 | D11=工期计划 | E11=待复核\n报审汇总表: A12=11 | B12=计划竣工日期 | C12=2029年02月28日 | D12=工期计划 | E12=待复核\n报审汇总表: A13=12 | B13=质量目标 | C13=确保姑苏杯，争创扬子杯 | D13=质量安全 | E13=待复核\n报审汇总表: A14=13 | B14=安全文明目标 | C14=江苏省建筑施工标准化星级工地 | D14=质量安全 | E14=待复核\n责任主体复核表: A1=责任类别 | B1=单位名称 | C1=负责人 | D1=证书或注册号 | E1=复核状态\n责任主体复核表: A2=建设单位 | B2=苏州澄湖科技发展有限公司 | C2=沈清源 | D2=不适用 | E2=待复核\n责任主体复核表: A3=施工单位 | B3=中建三局集团有限公司 | C3=唐宇航 | D3=中建三局集团有限公司 | E3=待复核\n责任主体复核表: A4=监理单位 | B4=苏州建设监理有限公司 | C4=韩志明 | D4=苏州建设监理有限公司 | E4=待复核\n责任主体复核表: A5=设计单位 | B5=苏州规划设计研究院股份有限公司 | C5=刘若川 | D5=不适用 | E5=待复核\n责任主体复核表: A6=勘察单位 | B6=江苏苏州地质工程勘察院 | C6=顾晨阳 | D6=不适用 | E6=待复核\n人工审核区: A1=审核项目 | B1=审核内容 | C1=填写说明\n人工审核区: A2=复核意见 | C2=人工填写，不自动填充\n人工审核区: A3=审核结论 | C3=人工填写，不自动填充\n人工审核区: A4=审核日期 | C4=人工填写，不自动填充",
+  "documentPreview": {
+    "type": "xlsx",
+    "sheets": [
+      {
+        "name": "报审汇总表",
+        "rows": [
+          [
+            "序号",
+            "待填写项目",
+            "填写内容",
+            "资料用途",
+            "复核状态"
+          ],
+          [
+            "1",
+            "工程名称",
+            "苏州澄湖科创园三期工程",
+            "开工报审",
+            "待复核"
+          ],
+          [
+            "2",
+            "项目代码",
+            "SZCHKCY-2026-03",
+            "开工报审",
+            "待复核"
+          ],
+          [
+            "3",
+            "工程地址",
+            "苏州市吴中区澄湖路 88 号",
+            "开工报审",
+            "待复核"
+          ],
+          [
+            "4",
+            "建设规模",
+            "4栋研发办公楼、1栋配套服务中心、地下车库及室外景观工程",
+            "工程概况",
+            "待复核"
+          ],
+          [
+            "5",
+            "建筑面积",
+            "142,350.75 平方米",
+            "工程概况",
+            "待复核"
+          ],
+          [
+            "6",
+            "结构形式",
+            "框架-剪力墙结构",
+            "工程概况",
+            "待复核"
+          ],
+          [
+            "7",
+            "合同编号",
+            "SZCHKCY-SG-2026-021",
+            "合同许可",
+            "待复核"
+          ],
+          [
+            "8",
+            "施工许可证编号",
+            "320506202611080101",
+            "合同许可",
+            "待复核"
+          ],
+          [
+            "9",
+            "合同价款",
+            "512,900,000 元",
+            "合同许可",
+            "待复核"
+          ],
+          [
+            "10",
+            "计划开工日期",
+            "2026年11月08日",
+            "工期计划",
+            "待复核"
+          ],
+          [
+            "11",
+            "计划竣工日期",
+            "2029年02月28日",
+            "工期计划",
+            "待复核"
+          ],
+          [
+            "12",
+            "质量目标",
+            "确保姑苏杯，争创扬子杯",
+            "质量安全",
+            "待复核"
+          ],
+          [
+            "13",
+            "安全文明目标",
+            "江苏省建筑施工标准化星级工地",
+            "质量安全",
+            "待复核"
+          ]
+        ]
+      },
+      {
+        "name": "责任主体复核表",
+        "rows": [
+          [
+            "责任类别",
+            "单位名称",
+            "负责人",
+            "证书或注册号",
+            "复核状态"
+          ],
+          [
+            "建设单位",
+            "苏州澄湖科技发展有限公司",
+            "沈清源",
+            "不适用",
+            "待复核"
+          ],
+          [
+            "施工单位",
+            "中建三局集团有限公司",
+            "唐宇航",
+            "中建三局集团有限公司",
+            "待复核"
+          ],
+          [
+            "监理单位",
+            "苏州建设监理有限公司",
+            "韩志明",
+            "苏州建设监理有限公司",
+            "待复核"
+          ],
+          [
+            "设计单位",
+            "苏州规划设计研究院股份有限公司",
+            "刘若川",
+            "不适用",
+            "待复核"
+          ],
+          [
+            "勘察单位",
+            "江苏苏州地质工程勘察院",
+            "顾晨阳",
+            "不适用",
+            "待复核"
+          ]
+        ]
+      },
+      {
+        "name": "人工审核区",
+        "rows": [
+          [
+            "审核项目",
+            "审核内容",
+            "填写说明"
+          ],
+          [
+            "复核意见",
+            "",
+            "人工填写，不自动填充"
+          ],
+          [
+            "审核结论",
+            "",
+            "人工填写，不自动填充"
+          ],
+          [
+            "审核日期",
+            "",
+            "人工填写，不自动填充"
+          ]
+        ]
+      }
+    ]
+  }
+}

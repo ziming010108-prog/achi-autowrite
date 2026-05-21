@@ -1,0 +1,648 @@
+{
+  "jobId": "formal_case_01_word_to_word-ai-only-regenerated",
+  "downloadName": "已填写结果.docx",
+  "downloadUrl": "",
+  "mode": "ai",
+  "warning": "",
+  "sourceFields": [
+    {
+      "name": "建设规模",
+      "value": "地上12层、地下2层的研发办公、配套商业及地下车库",
+      "evidence": "工程建设内容包括地上12层、地下2层的研发办公、配套商业及地下车库，总建筑面积为 128,560.35 平方米"
+    },
+    {
+      "name": "总建筑面积",
+      "value": "128,560.35 平方米",
+      "evidence": "总建筑面积为 128,560.35 平方米"
+    },
+    {
+      "name": "项目全称",
+      "value": "滨江智慧产业园二期工程",
+      "evidence": "项目全称为滨江智慧产业园二期工程"
+    },
+    {
+      "name": "项目代码",
+      "value": "BJZHY-2026-02",
+      "evidence": "项目代码为 BJZHY-2026-02"
+    },
+    {
+      "name": "项目位置",
+      "value": "南京市江北新区研创园浦滨路 199 号",
+      "evidence": "项目位于南京市江北新区研创园浦滨路 199 号"
+    },
+    {
+      "name": "施工合同编号",
+      "value": "BJZHY-SG-2026-018",
+      "evidence": "施工合同编号为 BJZHY-SG-2026-018"
+    },
+    {
+      "name": "施工许可证编号",
+      "value": "320111202606180101",
+      "evidence": "施工许可证编号为 320111202606180101"
+    },
+    {
+      "name": "合同造价",
+      "value": "486,320,000 元",
+      "evidence": "合同造价为 486,320,000 元"
+    },
+    {
+      "name": "计划开工日期",
+      "value": "2026年06月18日",
+      "evidence": "计划开工日期为 2026年06月18日"
+    },
+    {
+      "name": "计划竣工日期",
+      "value": "2028年03月30日",
+      "evidence": "计划竣工日期为 2028年03月30日"
+    },
+    {
+      "name": "质量目标",
+      "value": "确保扬子杯，争创鲁班奖",
+      "evidence": "质量目标为确保扬子杯，争创鲁班奖"
+    },
+    {
+      "name": "安全文明目标",
+      "value": "省级标准化文明工地",
+      "evidence": "安全文明目标为省级标准化文明工地"
+    },
+    {
+      "name": "建设单位",
+      "value": "南京滨江科创发展有限公司",
+      "evidence": "表1 第1行：建设单位 | 南京滨江科创发展有限公司"
+    },
+    {
+      "name": "施工总承包单位",
+      "value": "中国建筑第八工程局有限公司",
+      "evidence": "表1 第2行：施工总承包单位 | 中国建筑第八工程局有限公司"
+    },
+    {
+      "name": "监理单位",
+      "value": "江苏建科工程咨询有限公司",
+      "evidence": "表1 第3行：监理单位 | 江苏建科工程咨询有限公司"
+    },
+    {
+      "name": "设计单位",
+      "value": "东南大学建筑设计研究院有限公司",
+      "evidence": "表1 第4行：设计单位 | 东南大学建筑设计研究院有限公司"
+    },
+    {
+      "name": "勘察单位",
+      "value": "江苏省地质工程勘察院",
+      "evidence": "表1 第5行：勘察单位 | 江苏省地质工程勘察院"
+    },
+    {
+      "name": "项目经理",
+      "value": "周明远",
+      "evidence": "表2 第1行：项目经理 | 周明远"
+    },
+    {
+      "name": "项目经理执业证书号",
+      "value": "苏1322023202401188",
+      "evidence": "表2 第2行：项目经理执业证书号 | 苏1322023202401188"
+    },
+    {
+      "name": "总监理工程师",
+      "value": "李建国",
+      "evidence": "表2 第3行：总监理工程师 | 李建国"
+    },
+    {
+      "name": "总监注册号",
+      "value": "32009876",
+      "evidence": "表2 第4行：总监注册号 | 32009876"
+    },
+    {
+      "name": "结构形式",
+      "value": "框架-核心筒结构",
+      "evidence": "结构形式为框架-核心筒结构"
+    }
+  ],
+  "slots": [
+    {
+      "id": "docx:p:1",
+      "file_type": "docx",
+      "kind": "trailing_label",
+      "context": "本次申请开工的工程名称为：",
+      "label_hint": "本次申请开工的工程名称为",
+      "location": {
+        "paragraph_index": 1
+      }
+    },
+    {
+      "id": "docx:p:2",
+      "file_type": "docx",
+      "kind": "trailing_label",
+      "context": "工程代码为：",
+      "label_hint": "工程代码为",
+      "location": {
+        "paragraph_index": 2
+      }
+    },
+    {
+      "id": "docx:p:3",
+      "file_type": "docx",
+      "kind": "trailing_label",
+      "context": "本工程位于：",
+      "label_hint": "本工程位于",
+      "location": {
+        "paragraph_index": 3
+      }
+    },
+    {
+      "id": "docx:p:4",
+      "file_type": "docx",
+      "kind": "trailing_label",
+      "context": "施工许可证号：",
+      "label_hint": "施工许可证号",
+      "location": {
+        "paragraph_index": 4
+      }
+    },
+    {
+      "id": "docx:p:5",
+      "file_type": "docx",
+      "kind": "trailing_label",
+      "context": "施工合同编号为：",
+      "label_hint": "施工合同编号为",
+      "location": {
+        "paragraph_index": 5
+      }
+    },
+    {
+      "id": "docx:p:6",
+      "file_type": "docx",
+      "kind": "trailing_label",
+      "context": "合同价款为：",
+      "label_hint": "合同价款为",
+      "location": {
+        "paragraph_index": 6
+      }
+    },
+    {
+      "id": "docx:p:7",
+      "file_type": "docx",
+      "kind": "trailing_label",
+      "context": "计划开工日期为：",
+      "label_hint": "计划开工日期为",
+      "location": {
+        "paragraph_index": 7
+      }
+    },
+    {
+      "id": "docx:p:8",
+      "file_type": "docx",
+      "kind": "trailing_label",
+      "context": "计划竣工日期为：",
+      "label_hint": "计划竣工日期为",
+      "location": {
+        "paragraph_index": 8
+      }
+    },
+    {
+      "id": "docx:cell:0:0:1",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：建设规模；本行：建设规模 | 建筑面积",
+      "label_hint": "建设规模",
+      "location": {
+        "table_index": 0,
+        "row_index": 0,
+        "col_index": 1
+      }
+    },
+    {
+      "id": "docx:cell:0:0:3",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：建筑面积；本行：建设规模 | 建筑面积",
+      "label_hint": "建筑面积",
+      "location": {
+        "table_index": 0,
+        "row_index": 0,
+        "col_index": 3
+      }
+    },
+    {
+      "id": "docx:cell:0:1:1",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：结构类型；本行：结构类型 | 质量目标",
+      "label_hint": "结构类型",
+      "location": {
+        "table_index": 0,
+        "row_index": 1,
+        "col_index": 1
+      }
+    },
+    {
+      "id": "docx:cell:0:1:3",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：质量目标；本行：结构类型 | 质量目标",
+      "label_hint": "质量目标",
+      "location": {
+        "table_index": 0,
+        "row_index": 1,
+        "col_index": 3
+      }
+    },
+    {
+      "id": "docx:cell:0:2:1",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：安全目标；本行：安全目标 | 建设单位",
+      "label_hint": "安全目标",
+      "location": {
+        "table_index": 0,
+        "row_index": 2,
+        "col_index": 1
+      }
+    },
+    {
+      "id": "docx:cell:0:2:3",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：建设单位；本行：安全目标 | 建设单位",
+      "label_hint": "建设单位",
+      "location": {
+        "table_index": 0,
+        "row_index": 2,
+        "col_index": 3
+      }
+    },
+    {
+      "id": "docx:cell:0:3:1",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：施工单位；本行：施工单位 | 监理单位",
+      "label_hint": "施工单位",
+      "location": {
+        "table_index": 0,
+        "row_index": 3,
+        "col_index": 1
+      }
+    },
+    {
+      "id": "docx:cell:0:3:3",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：监理单位；本行：施工单位 | 监理单位",
+      "label_hint": "监理单位",
+      "location": {
+        "table_index": 0,
+        "row_index": 3,
+        "col_index": 3
+      }
+    },
+    {
+      "id": "docx:cell:0:4:1",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：设计单位；本行：设计单位 | 勘察单位",
+      "label_hint": "设计单位",
+      "location": {
+        "table_index": 0,
+        "row_index": 4,
+        "col_index": 1
+      }
+    },
+    {
+      "id": "docx:cell:0:4:3",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：勘察单位；本行：设计单位 | 勘察单位",
+      "label_hint": "勘察单位",
+      "location": {
+        "table_index": 0,
+        "row_index": 4,
+        "col_index": 3
+      }
+    },
+    {
+      "id": "docx:cell:0:5:1",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：项目经理；本行：项目经理 | 项目经理证号",
+      "label_hint": "项目经理",
+      "location": {
+        "table_index": 0,
+        "row_index": 5,
+        "col_index": 1
+      }
+    },
+    {
+      "id": "docx:cell:0:5:3",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：项目经理证号；本行：项目经理 | 项目经理证号",
+      "label_hint": "项目经理证号",
+      "location": {
+        "table_index": 0,
+        "row_index": 5,
+        "col_index": 3
+      }
+    },
+    {
+      "id": "docx:cell:0:6:1",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：总监理工程师；本行：总监理工程师 | 总监注册号",
+      "label_hint": "总监理工程师",
+      "location": {
+        "table_index": 0,
+        "row_index": 6,
+        "col_index": 1
+      }
+    },
+    {
+      "id": "docx:cell:0:6:3",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：总监注册号；本行：总监理工程师 | 总监注册号",
+      "label_hint": "总监注册号",
+      "location": {
+        "table_index": 0,
+        "row_index": 6,
+        "col_index": 3
+      }
+    },
+    {
+      "id": "docx:cell:0:7:1",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：资料员复核日期；本行：资料员复核日期 | 监理审核日期",
+      "label_hint": "资料员复核日期",
+      "location": {
+        "table_index": 0,
+        "row_index": 7,
+        "col_index": 1
+      }
+    },
+    {
+      "id": "docx:cell:0:7:3",
+      "file_type": "docx",
+      "kind": "empty_cell",
+      "context": "当前单元格：空白；左侧：监理审核日期；本行：资料员复核日期 | 监理审核日期",
+      "label_hint": "监理审核日期",
+      "location": {
+        "table_index": 0,
+        "row_index": 7,
+        "col_index": 3
+      }
+    }
+  ],
+  "fills": [
+    {
+      "slot_id": "docx:p:1",
+      "value": "滨江智慧产业园二期工程",
+      "source_field": "项目全称",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:p:2",
+      "value": "BJZHY-2026-02",
+      "source_field": "项目代码",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:p:3",
+      "value": "南京市江北新区研创园浦滨路 199 号",
+      "source_field": "项目位置",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:p:4",
+      "value": "320111202606180101",
+      "source_field": "施工许可证编号",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:p:5",
+      "value": "BJZHY-SG-2026-018",
+      "source_field": "施工合同编号",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:p:6",
+      "value": "486,320,000 元",
+      "source_field": "合同造价",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:p:7",
+      "value": "2026年06月18日",
+      "source_field": "计划开工日期",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:p:8",
+      "value": "2028年03月30日",
+      "source_field": "计划竣工日期",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:0:1",
+      "value": "地上12层、地下2层的研发办公、配套商业及地下车库",
+      "source_field": "建设规模",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:0:3",
+      "value": "128,560.35 平方米",
+      "source_field": "总建筑面积",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:1:1",
+      "value": "框架-核心筒结构",
+      "source_field": "结构形式",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:1:3",
+      "value": "确保扬子杯，争创鲁班奖",
+      "source_field": "质量目标",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:2:1",
+      "value": "省级标准化文明工地",
+      "source_field": "安全文明目标",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:2:3",
+      "value": "南京滨江科创发展有限公司",
+      "source_field": "建设单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:3:1",
+      "value": "中国建筑第八工程局有限公司",
+      "source_field": "施工总承包单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:3:3",
+      "value": "江苏建科工程咨询有限公司",
+      "source_field": "监理单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:4:1",
+      "value": "东南大学建筑设计研究院有限公司",
+      "source_field": "设计单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:4:3",
+      "value": "江苏省地质工程勘察院",
+      "source_field": "勘察单位",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:5:1",
+      "value": "周明远",
+      "source_field": "项目经理",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:5:3",
+      "value": "苏1322023202401188",
+      "source_field": "项目经理执业证书号",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:6:1",
+      "value": "李建国",
+      "source_field": "总监理工程师",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    },
+    {
+      "slot_id": "docx:cell:0:6:3",
+      "value": "32009876",
+      "source_field": "总监注册号",
+      "confidence": 0.95,
+      "reason": "AI识别待填字段并选择参考来源"
+    }
+  ],
+  "filledText": "单位工程开工报审表\n本次申请开工的工程名称为：滨江智慧产业园二期工程\n工程代码为：BJZHY-2026-02\n本工程位于：南京市江北新区研创园浦滨路 199 号\n施工许可证号：320111202606180101\n施工合同编号为：BJZHY-SG-2026-018\n合同价款为：486,320,000 元\n计划开工日期为：2026年06月18日\n计划竣工日期为：2028年03月30日\n工程概况与责任主体\n表1 第1行：建设规模 | 地上12层、地下2层的研发办公、配套商业及地下车库 | 建筑面积 | 128,560.35 平方米\n表1 第2行：结构类型 | 框架-核心筒结构 | 质量目标 | 确保扬子杯，争创鲁班奖\n表1 第3行：安全目标 | 省级标准化文明工地 | 建设单位 | 南京滨江科创发展有限公司\n表1 第4行：施工单位 | 中国建筑第八工程局有限公司 | 监理单位 | 江苏建科工程咨询有限公司\n表1 第5行：设计单位 | 东南大学建筑设计研究院有限公司 | 勘察单位 | 江苏省地质工程勘察院\n表1 第6行：项目经理 | 周明远 | 项目经理证号 | 苏1322023202401188\n表1 第7行：总监理工程师 | 李建国 | 总监注册号 | 32009876\n表1 第8行：资料员复核日期 | 监理审核日期",
+  "documentPreview": {
+    "type": "docx",
+    "blocks": [
+      {
+        "type": "paragraph",
+        "text": "单位工程开工报审表"
+      },
+      {
+        "type": "paragraph",
+        "text": "本次申请开工的工程名称为：滨江智慧产业园二期工程"
+      },
+      {
+        "type": "paragraph",
+        "text": "工程代码为：BJZHY-2026-02"
+      },
+      {
+        "type": "paragraph",
+        "text": "本工程位于：南京市江北新区研创园浦滨路 199 号"
+      },
+      {
+        "type": "paragraph",
+        "text": "施工许可证号：320111202606180101"
+      },
+      {
+        "type": "paragraph",
+        "text": "施工合同编号为：BJZHY-SG-2026-018"
+      },
+      {
+        "type": "paragraph",
+        "text": "合同价款为：486,320,000 元"
+      },
+      {
+        "type": "paragraph",
+        "text": "计划开工日期为：2026年06月18日"
+      },
+      {
+        "type": "paragraph",
+        "text": "计划竣工日期为：2028年03月30日"
+      },
+      {
+        "type": "paragraph",
+        "text": "工程概况与责任主体"
+      },
+      {
+        "type": "table",
+        "rows": [
+          [
+            "建设规模",
+            "地上12层、地下2层的研发办公、配套商业及地下车库",
+            "建筑面积",
+            "128,560.35 平方米"
+          ],
+          [
+            "结构类型",
+            "框架-核心筒结构",
+            "质量目标",
+            "确保扬子杯，争创鲁班奖"
+          ],
+          [
+            "安全目标",
+            "省级标准化文明工地",
+            "建设单位",
+            "南京滨江科创发展有限公司"
+          ],
+          [
+            "施工单位",
+            "中国建筑第八工程局有限公司",
+            "监理单位",
+            "江苏建科工程咨询有限公司"
+          ],
+          [
+            "设计单位",
+            "东南大学建筑设计研究院有限公司",
+            "勘察单位",
+            "江苏省地质工程勘察院"
+          ],
+          [
+            "项目经理",
+            "周明远",
+            "项目经理证号",
+            "苏1322023202401188"
+          ],
+          [
+            "总监理工程师",
+            "李建国",
+            "总监注册号",
+            "32009876"
+          ],
+          [
+            "资料员复核日期",
+            "",
+            "监理审核日期",
+            ""
+          ]
+        ]
+      }
+    ]
+  }
+}

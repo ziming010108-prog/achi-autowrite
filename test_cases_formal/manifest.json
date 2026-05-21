@@ -1,0 +1,14 @@
+[
+  {
+    "case": "formal_case_01_word_to_word",
+    "source": "完整资料.docx",
+    "template": "待填写资料.docx",
+    "purpose": "Word 资料汇编填写 Word 开工报审表，源文件和待填文件都包含正文段落与表格。"
+  },
+  {
+    "case": "formal_case_04_word_to_excel",
+    "source": "完整资料.docx",
+    "template": "待填写资料.xlsx",
+    "purpose": "Word 工程资料汇编填写 Excel 报审汇总和责任主体复核表，验证 Word 到 Excel 的 AI-only 填充。"
+  }
+]

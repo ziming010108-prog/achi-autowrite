@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>建筑资料智能填写助手</title>
+    <link rel="stylesheet" href="/static/styles.css?v=20260518-6" />
+  </head>
+  <body>
+    <main class="shell">
+      <div class="app">
+        <header class="topbar">
+          <div>
+            <h1>建筑资料智能填写助手</h1>
+            <p class="subtitle">拖拽或选择参考资料和待填写资料，系统根据待填写内容自动提取并填入。</p>
+          </div>
+          <div class="status" id="health"><span class="dot"></span>服务检测中</div>
+        </header>
+
+        <form id="fill-form" class="workspace" aria-label="智能填写工作台">
+          <div class="files">
+            <article class="file-card">
+              <h2>参考资料</h2>
+              <p class="desc">Word / PDF / Excel，最多 3 个文件</p>
+              <div class="drop-zone" data-drop-zone="source-file" aria-label="拖拽或选择参考资料">
+                <div>
+                  <div class="drop-mark" aria-hidden="true"></div>
+                  <strong class="drop-title">拖拽文件到这里</strong>
+                  <span class="drop-sub">或点击选择参考资料，最多 3 个</span>
+                </div>
+              </div>
+              <div class="file-meta">
+                <div class="file-name">
+                  <strong id="source-file-name">尚未选择文件</strong>
+                  <span>支持 Word / PDF / Excel，最多 3 个</span>
+                </div>
+                <div class="file-actions">
+                  <button id="source-open" class="secondary" type="button">打开</button>
+                  <button id="source-picker" class="secondary" type="button">选择</button>
+                </div>
+                <input id="source-file" class="native-file-input" name="source_files" type="file" accept=".docx,.xlsx,.pdf" multiple />
+              </div>
+            </article>
+
+            <div class="flow" aria-hidden="true">
+              <span>智能提取<br />并填入</span>
+            </div>
+
+            <article class="file-card">
+              <h2>待填写资料</h2>
+              <p class="desc">需要补全的 Word / Excel</p>
+              <div class="drop-zone" data-drop-zone="template-file" aria-label="拖拽或选择待填写资料">
+                <div>
+                  <div class="drop-mark" aria-hidden="true"></div>
+                  <strong class="drop-title">拖拽文件到这里</strong>
+                  <span class="drop-sub">或点击选择待填写资料</span>
+                </div>
+              </div>
+              <div class="file-meta">
+                <div class="file-name">
+                  <strong id="template-file-name">尚未选择文件</strong>
+                  <span>支持 .docx / .xlsx</span>
+                </div>
+                <div class="file-actions">
+                  <button id="template-open" class="secondary" type="button">打开</button>
+                  <button id="template-picker" class="secondary" type="button">选择</button>
+                </div>
+                <input id="template-file" class="native-file-input" name="template_file" type="file" accept=".docx,.xlsx" />
+              </div>
+            </article>
+          </div>
+
+          <div class="action-bar">
+            <div class="action-copy">
+              <strong>准备将参考资料中的匹配内容填入待填写资料</strong>
+              <span>写入前自动备份，低置信度内容会标记待确认。</span>
+            </div>
+            <div class="action-buttons">
+              <button id="completed-open" class="secondary" type="button">打开完成文件</button>
+              <button id="submit-button" class="primary" type="submit">开始智能填写</button>
+            </div>
+          </div>
+
+          <div class="progress">
+            <div class="section-title">
+              <h2>填写进度</h2>
+              <span id="message" class="mode-note">等待选择资料</span>
+            </div>
+
+            <div class="steps">
+              <div class="step" data-step="source">
+                <small>1</small>
+                <strong>读取参考资料</strong>
+              </div>
+              <div class="step" data-step="target">
+                <small>2</small>
+                <strong>识别待填内容</strong>
+              </div>
+              <div class="step" data-step="match">
+                <small>3</small>
+                <strong>智能提取匹配</strong>
+              </div>
+              <div class="step" data-step="write">
+                <small>4</small>
+                <strong>写入待填写资料</strong>
+              </div>
+            </div>
+
+            <div id="summary" class="summary hidden" aria-label="填写结果摘要"></div>
+
+          </div>
+        </form>
+
+        <footer class="footer-note">
+          <span>本地插件</span>
+          <span>支持 Word / Excel</span>
+          <span id="last-run">尚未运行</span>
+        </footer>
+      </div>
+    </main>
+
+    <script src="/static/app.js?v=20260521-1"></script>
+  </body>
+</html>
